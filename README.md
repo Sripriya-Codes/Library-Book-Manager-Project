@@ -14,6 +14,17 @@ A library management desktop app built with **Python and Flet**, using a shared 
 - Reports: 8 reports with CSV export
 - Settings: library details, loan days, fine per day, max books per student, database backup and restore
 
+## Screenshots
+
+### Dashboard
+![Dashboard](screenshots/01_dashboard.png)
+
+### Book Management
+![Book Management](screenshots/02_books.png)
+
+### Issue and Return
+![Issue and Return](screenshots/03_issue_return.png)
+
 ## Requirements
 
 - Python 3.10 or newer
