@@ -17,13 +17,13 @@ A library management desktop app built with **Python and Flet**, using a shared 
 ## Screenshots
 
 ### Dashboard
-![Dashboard](screenshots/01_dashboard.png)
+![Dashboard:](screenshots/01_dashboard.png)
 
 ### Book Management
-![Book Management](screenshots/02_books.png)
+![Book Management:](screenshots/02_books.png)
 
 ### Issue and Return
-![Issue and Return](screenshots/03_issue_return.png)
+![Issue and Return:](screenshots/03_issue_return.png)
 
 ## Requirements
 
